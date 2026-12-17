@@ -16,7 +16,7 @@ st.divider()
 from functions import calculate_bz
 
 st.title("Magnetic Field Calculator")
-st.caption(red["Developed by Prakash"])
+%st.caption(red["Developed by Prakash"])
 
 uploaded_file = st.file_uploader(
     "Upload CSV file", type="csv"
