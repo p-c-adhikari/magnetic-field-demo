@@ -2,11 +2,21 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
+st.title("Magnetic Field Calculator")
+st.header("Results")
+st.subheader("Field at the selected position")
+
+st.write("Choose a position to calculate the magnetic field.")
+st.caption("Developed by :red[Prakash]")
+
+st.markdown("**Bold text**, *italic text*, and :blue[blue text]")
+st.latex(r"B_z(x,y) = 100 + x + y + 2xy")
+st.divider()
 
 from functions import calculate_bz
 
 st.title("Magnetic Field Calculator")
-st.caption("Developed by Prakash", color = 'red')
+st.caption(red["Developed by Prakash"])
 
 uploaded_file = st.file_uploader(
     "Upload CSV file", type="csv"
