@@ -6,7 +6,7 @@ import numpy as np
 from functions import calculate_bz
 
 st.title("Magnetic Field Calculator")
-st.caption("Developed by Prakash")
+st.caption("Developed by Prakash", color = 'red')
 
 uploaded_file = st.file_uploader(
     "Upload CSV file", type="csv"
